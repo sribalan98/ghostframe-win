@@ -98,9 +98,12 @@ Building GhostFrame requires **MSVC (Visual Studio 2022 / 2026 Build Tools)** an
    ```
    *(This script automatically fetches Dear ImGui, initializes the MSVC x64 environment, configures CMake, and builds the Release binaries.)*
 
-3. Launch GhostFrame:
+3. Test or launch GhostFrame directly (without rebuilding):
    ```powershell
-   .\build\bin\Release\ghostframe-gui.exe
+   # Interactive tester & launcher (GUI, CLI Verifier, or Notepad test target)
+   .\test.ps1
+   # Or run via Batch:
+   test.bat
    ```
 
 4. *(Optional)* To generate the portable zip package and Inno Setup installer:
