@@ -1,0 +1,21 @@
+// Font Awesome 6 Solid Unicode glyphs matching fa-solid-900.ttf
+pub const DESKTOP: &str = "\u{f390}";
+pub const BULLSEYE: &str = "\u{f140}";
+pub const SHIELD_HALVED: &str = "\u{f3ed}";
+pub const BOOK_OPEN: &str = "\u{f518}";
+pub const EYE: &str = "\u{f06e}";
+pub const EYE_SLASH: &str = "\u{f070}";
+pub const MAGNIFYING_GLASS: &str = "\u{f002}";
+pub const TABLE_CELLS_LARGE: &str = "\u{f009}";
+pub const ROTATE_RIGHT: &str = "\u{f2f9}";
+pub const ARROWS_ROTATE: &str = "\u{f021}";
+pub const STAR: &str = "\u{f005}";
+pub const CROSSHAIRS: &str = "\u{f05b}";
+pub const CAMERA: &str = "\u{f030}";
+pub const PLUS: &str = "\u{002b}";
+pub const TRASH_CAN: &str = "\u{f2ed}";
+pub const WINDOW_RESTORE: &str = "\u{f2d2}";
+pub const EXPAND: &str = "\u{f065}";
+pub const COMPRESS: &str = "\u{f066}";
+pub const LOCK: &str = "\u{f023}";
+pub const CROP: &str = "\u{f125}";

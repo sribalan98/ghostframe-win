@@ -1,8 +1,13 @@
 # ==============================================================================
-# GhostFrame - Git Ignore Rules
+# GhostFrame - 100% Pure Rust Git Ignore Rules
 # ==============================================================================
 
-# Build Output Directories
+# Rust / Cargo Build Artifacts
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Staged Output & Distribution Directories
 build/
 Build/
 dist/
@@ -11,44 +16,15 @@ bin/
 lib/
 out/
 
-# CMake Artifacts
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-CTestTestfile.cmake
-
-# Visual Studio & MSVC Temporary Files
-.vs/
-*.sln
-*.vcxproj
-*.vcxproj.filters
-*.vcxproj.user
-*.suo
-*.user
-*.pdb
-*.idb
-*.ilk
-*.obj
-*.exp
-*.lib
-*.tlog
-*.ipch
-*.log
-
-# Compiled Executables and Dynamic Libraries (except tracked assets)
+# Compiled Executables, Libraries & Debug Symbols
 *.exe
 *.dll
-
-# Dear ImGui Runtime Configuration & Dynamic Third-Party Downloads
-imgui.ini
-third_party/imgui/
-third_party/imgui-*/
-third_party/*.zip
+*.lib
+*.pdb
+*.res
 
 # Temporary Debug & Scratch Logs
 procs.txt
-scratch_find_windows.ps1
 scratch/
 *.tmp
 
@@ -57,14 +33,16 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
-# IDE, Editor & Internal Assistant Settings
+# IDE, Editor & Assistant Settings
 .vscode/
 .idea/
 .agents/
 
-# Explicitly Keep Essential Tracked Media & Icon Assets
+# Keep Essential Tracked Assets
 !resources/
 !resources/ghostframe.ico
-!src/icon/
-!src/icon/ghostframe.png
-!src/icon/ghostframe.ico
+!resources/ghostframe.png
+!resources/ghostframe.rc
+!resources/ghostframe.manifest
+!resources/fonts/
+!resources/fonts/fa-solid-900.ttf
